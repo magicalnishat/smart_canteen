@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu | Campus Bites</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Campus Bites.</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="cart.html">My Cart</a>
+        <a href="orders.html">My Orders</a>
+        <a href="login.html" class="btn">Login</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="section">
+        <h1 class="section-title">Our Food Menu</h1>
+        <p style="color:#68746B; margin-bottom:25px;">
+            Freshly prepared favourites for your campus break.
+        </p>
+
+        <input
+            type="text"
+            id="food-search"
+            class="search-box"
+            placeholder="Search food items..."
+            oninput="searchFood()">
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">All Food Items</h2>
+
+        <div class="food-grid">
+
+            <div class="food-card" data-name="veg burger">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700" alt="Veg burger">
+                <div class="food-details">
+                    <h3>Veg Burger</h3>
+                    <p>Crispy and freshly prepared</p>
+                    <div class="food-bottom">
+                        <span class="price">₹60</span>
+                        <button class="btn" onclick="addToCart('Veg Burger',60)">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-name="cheese pizza">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700" alt="Cheese pizza">
+                <div class="food-details">
+                    <h3>Cheese Pizza</h3>
+                    <p>Delicious cheesy pizza</p>
+                    <div class="food-bottom">
+                        <span class="price">₹100</span>
+                        <button class="btn" onclick="addToCart('Cheese Pizza',100)">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-name="veg sandwich">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700" alt="Veg sandwich">
+                <div class="food-details">
+                    <h3>Veg Sandwich</h3>
+                    <p>Fresh vegetable sandwich</p>
+                    <div class="food-bottom">
+                        <span class="price">₹50</span>
+                        <button class="btn" onclick="addToCart('Veg Sandwich',50)">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-name="french fries">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700" alt="French fries">
+                <div class="food-details">
+                    <h3>French Fries</h3>
+                    <p>Golden crispy potato fries</p>
+                    <div class="food-bottom">
+                        <span class="price">₹60</span>
+                        <button class="btn" onclick="addToCart('French Fries',60)">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-name="masala dosa">
+                <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=700" alt="Masala dosa">
+                <div class="food-details">
+                    <h3>Masala Dosa</h3>
+                    <p>Traditional South Indian dosa</p>
+                    <div class="food-bottom">
+                        <span class="price">₹70</span>
+                        <button class="btn" onclick="addToCart('Masala Dosa',70)">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-name="fresh juice">
+                <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700" alt="Fresh juice">
+                <div class="food-details">
+                    <h3>Fresh Juice</h3>
+                    <p>Refreshing fruit juice</p>
+                    <div class="food-bottom">
+                        <span class="price">₹40</span>
+                        <button class="btn" onclick="addToCart('Fresh Juice',40)">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>Campus Bites.</h3>
+    <p>Smart Canteen Pre-Ordering System</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

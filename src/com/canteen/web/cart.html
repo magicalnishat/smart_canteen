@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart | Smart Canteen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h2>Smart Canteen</h2>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="cart.html">Cart</a>
+                <a href="orders.html">My Orders</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+
+        <h1 class="section-title">Your Shopping Cart</h1>
+        <p>Review your selected food items before checkout.</p>
+
+        <div id="cart-items">
+            <p>Your cart is currently empty.</p>
+        </div>
+
+        <div style="margin-top: 30px; padding: 20px; background: white; border-radius: 12px;">
+
+            <h2>Total: ₹<span id="cart-total">0</span></h2>
+
+            <div style="margin-top: 20px;">
+
+                <label for="pickup-time">
+                    **Select Pickup Time**
+                </label>
+
+                <select id="pickup-time"
+                    style="display: block; width: 100%; padding: 12px; margin-top: 10px;">
+
+                    <option value="">Choose a time slot</option>
+                    <option value="12:00 PM">12:00 PM</option>
+                    <option value="12:30 PM">12:30 PM</option>
+                    <option value="1:00 PM">1:00 PM</option>
+                    <option value="1:30 PM">1:30 PM</option>
+
+                </select>
+
+            </div>
+
+            <button class="btn"
+                onclick="checkout()"
+                style="margin-top: 20px;">
+
+                Proceed to Checkout
+
+            </button>
+
+        </div>
+
+        <p style="margin-top: 20px;">
+            <a href="menu.html">Continue Shopping</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Smart Canteen System. Academic Project Prototype.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
